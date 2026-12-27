@@ -1,0 +1,19 @@
+# .NET
+bin/
+obj/
+*.user
+backend/data/
+*.db
+*.db-shm
+*.db-wal
+
+# Node
+node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Editors / OS
+.vs/
+.vscode/
+.idea/
+.DS_Store
