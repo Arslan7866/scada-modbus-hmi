@@ -1,0 +1,21 @@
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "5101:5101"
+      - "1502:1502"
+      - "1503:1503/udp"
+    volumes:
+      - historian:/data
+    environment:
+      Cors__Origins__0: http://localhost:5171
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "5171:80"
+    depends_on:
+      - backend
+
+volumes:
+  historian:
